@@ -1,13 +1,13 @@
 # Ingestion Status
 
-_Auto-regenerated daily at 05:00 UTC. Last refresh: 2026-12-16 15:51:30Z._
+_Auto-regenerated daily at 05:00 UTC. Last refresh: 2026-12-17 11:30:14Z._
 
 ## Corpus totals
 
 | Source | Items | Details |
 |---|---|---|
-| Romanian legislation (acts) | 189,538 | clean: 152,482, partial: 407, failed: 823 |
-| Romanian legislation (articles) | 1,223,422 | |
+| Romanian legislation (acts) | 189,585 | clean: 152,465, partial: 407, failed: 818 |
+| Romanian legislation (articles) | 1,223,699 | |
 | ICCJ jurisprudence | 23,361 | |
 | CCR jurisprudence | 21,344 | |
 
@@ -15,12 +15,12 @@ _Auto-regenerated daily at 05:00 UTC. Last refresh: 2026-12-16 15:51:30Z._
 
 | Metric | Value |
 |---|---|
-| Pending (queue) | 0 |
-| Ingested | 191,192 |
+| Pending (queue) | 30 |
+| Ingested | 191,208 |
 | Failed | 9 |
 | Skipped (non-legislation content) | 2,606 |
-| Last activity | 2026-12-16 15:40:35Z |
-| 7-day avg items ingested/day | 1,087 |
+| Last activity | 2026-12-17 11:29:28Z |
+| 7-day avg items ingested/day | 1,003 |
 
 ## Rate policy
 
@@ -32,7 +32,7 @@ _Auto-regenerated daily at 05:00 UTC. Last refresh: 2026-12-16 15:51:30Z._
 
 | Source | Last successful request |
 |---|---|
-| `legislatie.just.ro` — legislation | 2026-12-16 15:40:35Z |
+| `legislatie.just.ro` — legislation | 2026-12-17 11:29:28Z |
 
 ## Known issues
 
