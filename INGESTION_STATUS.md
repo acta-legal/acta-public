@@ -1,6 +1,6 @@
 # Ingestion Status
 
-_Auto-regenerated daily at 05:00 UTC. Last refresh: 2026-12-22 12:28:38Z._
+_Auto-regenerated daily at 05:00 UTC. Last refresh: 2026-12-23 12:02:43Z._
 
 ## Corpus totals
 
@@ -15,12 +15,12 @@ _Auto-regenerated daily at 05:00 UTC. Last refresh: 2026-12-22 12:28:38Z._
 
 | Metric | Value |
 |---|---|
-| Pending (queue) | 12 |
-| Ingested | 191,240 |
-| Failed | 18 |
+| Pending (queue) | 4 |
+| Ingested | 191,239 |
+| Failed | 44 |
 | Skipped (non-legislation content) | 2,605 |
 | Last activity | 2026-12-21 13:45:32Z |
-| 7-day avg items ingested/day | 224 |
+| 7-day avg items ingested/day | 206 |
 
 ## Rate policy
 
