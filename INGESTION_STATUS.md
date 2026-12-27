@@ -1,15 +1,15 @@
 # Ingestion Status
 
-_Auto-regenerated daily at 05:00 UTC. Last refresh: 2026-12-26 11:30:21Z._
+_Auto-regenerated daily at 05:00 UTC. Last refresh: 2026-12-27 11:38:44Z._
 
 ## Corpus totals
 
 | Source | Items | Details |
 |---|---|---|
-| Romanian legislation (acts) | 189,832 | clean: 152,675, partial: 407, failed: 803 |
-| Romanian legislation (articles) | 1,241,699 | |
-| ICCJ jurisprudence | 23,366 | |
-| CCR jurisprudence | 21,344 | |
+| Romanian legislation (acts) | 189,842 | clean: 152,685, partial: 407, failed: 803 |
+| Romanian legislation (articles) | 1,241,772 | |
+| ICCJ jurisprudence | 23,371 | |
+| CCR jurisprudence | 21,462 | |
 
 ## Backfill — Romanian legislation
 
@@ -20,7 +20,7 @@ _Auto-regenerated daily at 05:00 UTC. Last refresh: 2026-12-26 11:30:21Z._
 | Failed | 45 |
 | Skipped (non-legislation content) | 2,605 |
 | Last activity | 2026-12-26 05:31:33Z |
-| 7-day avg items ingested/day | 159 |
+| 7-day avg items ingested/day | 88 |
 
 ## Rate policy
 
